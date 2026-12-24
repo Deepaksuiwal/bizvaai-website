@@ -5,307 +5,266 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="BizvaAI builds custom AI agents, WhatsApp automation, voice receptionists, and fast websites for growing businesses in India.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23081124'/%3E%3Cpath d='M18 14h16c8 0 13 4 13 11 0 4-2 7-6 9 5 2 8 6 8 11 0 8-6 13-15 13H18V14zm10 16h5c3 0 5-2 5-4s-2-4-5-4h-5v8zm0 18h6c3.5 0 6-2 6-5s-2.5-5-6-5h-6v10z' fill='%232563FF'/%3E%3Cpath d='M26 24l12 8-12 8V24z' fill='%230EA5FF'/%3E%3C/svg%3E">
-<title>BizvaAI — Build. Automate. Grow.</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23081124'/%3E%3Cpath d='M18 14h16c8 0 13 4 13 11 0 4-2 7-6 9 5 2 8 6 8 11 0 8-6 13-15 13H18V14z' fill='%232563FF'/%3E%3Cpath d='M26 24l12 8-12 8V24z' fill='%230EA5FF'/%3E%3C/svg%3E">
+<title>BizvaAI — Build. Automate. Scale with AI.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#081124;
-  --navy-2:#0D1B3E;
-  --navy-3:#11234D;
-  --blue:#2563FF;
-  --blue-d:#1649D6;
-  --cyan:#0EA5FF;
-  --violet:#7C3AED;
-  --bg:#F8FAFC;
-  --surface:#FFFFFF;
-  --line:#E2E8F0;
-  --line-dark:rgba(255,255,255,.1);
-  --ink:#0B132B;
-  --ink-2:#475569;
-  --mute:#64748B;
-  --display:"Sora","Inter",system-ui,sans-serif;
+  --navy:#081124;--navy-2:#0D1B3E;--navy-3:#11234D;
+  --blue:#2563FF;--blue-d:#1649D6;--blue-l:#E9EFFF;
+  --cyan:#0EA5FF;--violet:#7C3AED;--lime:#C6F432;--lime-d:#7FA80C;
+  --bg:#F8FAFC;--surface:#FFFFFF;--line:#DCE4EF;--line-d:rgba(255,255,255,.11);
+  --ink:#0B132B;--ink-2:#334155;--mute:#64748B;--red:#EF4444;--green:#22C55E;
+  --display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
   --sans:"Inter",system-ui,-apple-system,sans-serif;
-  --ease:cubic-bezier(.22,.61,.21,1);
-  --r:20px;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.22,.61,.21,1);--spring:cubic-bezier(.34,1.56,.64,1);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font-family:var(--sans);
-  font-size:16px;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:clip;
-}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-
-h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.03em;line-height:1.08;margin:0}
-h1{font-size:clamp(2.5rem,5.2vw,4.35rem);font-weight:700}
-h2{font-size:clamp(1.9rem,3.8vw,2.9rem);font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.03em;line-height:1.05;margin:0}
+h1{font-size:clamp(2.4rem,4.9vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.8vw,2.95rem);font-weight:800}
 h3{font-size:1.22rem;font-weight:700}
 p{margin:0}
 
-.grad-text{
-  background:linear-gradient(120deg,#38BDF8 0%,#2563FF 50%,#A78BFA 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--blue);padding:6px 13px;border-radius:999px;
-  background:rgba(37,99,255,.08);border:1px solid rgba(37,99,255,.18);
-}
-.eyebrow.dark{
-  color:#7DD3FC;background:rgba(14,165,255,.1);border:1px solid rgba(56,189,248,.28);
-}
-.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
-.sub{font-size:1.08rem;color:var(--ink-2);max-width:54ch;line-height:1.65}
+.hl{position:relative;display:inline-block;z-index:0}
+.hl::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.06em;height:.28em;background:var(--lime);border-radius:4px;transform:rotate(-1.2deg);z-index:-1}
+.grad-text{background:linear-gradient(115deg,#38BDF8,#2563FF 52%,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.73rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);padding:6px 13px;border-radius:999px;background:var(--blue-l);border:1.5px solid rgba(37,99,255,.22)}
+.eyebrow.dark{color:#7DD3FC;background:rgba(14,165,255,.12);border-color:rgba(56,189,248,.3)}
+.eyebrow.lime{color:var(--ink);background:var(--lime);border:1.5px solid var(--navy)}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.sub{font-size:1.05rem;color:var(--ink-2);max-width:54ch;line-height:1.6}
 .sub.light{color:#94A3B8}
 
-/* buttons */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  font-weight:600;font-size:.94rem;padding:13px 22px;border-radius:12px;
-  border:1px solid transparent;transition:transform .2s var(--ease),box-shadow .25s ease,background .2s,border-color .2s;
-  white-space:nowrap;
-}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{
-  background:linear-gradient(135deg,#2563FF,#1652F0);color:#fff;
-  box-shadow:0 10px 26px -10px rgba(37,99,255,.65);
-}
-.btn-primary:hover{box-shadow:0 14px 32px -8px rgba(37,99,255,.8)}
-.btn-ghost-dark{
-  background:rgba(255,255,255,.06);color:#E2E8F0;
-  border:1px solid rgba(255,255,255,.16);
-}
-.btn-ghost-dark:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32)}
-.btn-ghost{
-  background:#fff;color:var(--ink);border:1px solid var(--line);
-}
-.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
-.btn-sm{padding:9px 16px;font-size:.86rem;border-radius:10px}
+/* tactile 3D push buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:.94rem;padding:13px 22px;border-radius:14px;border:1.5px solid transparent;transition:transform .16s var(--spring),box-shadow .16s ease,background .18s;white-space:nowrap}
+.btn-primary{background:var(--blue);color:#fff;border-color:var(--navy);box-shadow:0 5px 0 var(--blue-d),0 14px 28px -12px rgba(37,99,255,.65)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--blue-d),0 18px 32px -12px rgba(37,99,255,.78)}
+.btn-primary:active{transform:translateY(3px);box-shadow:0 2px 0 var(--blue-d)}
+.btn-lime{background:var(--lime);color:var(--ink);border-color:var(--navy);box-shadow:0 5px 0 var(--lime-d)}
+.btn-lime:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--lime-d)}
+.btn-lime:active{transform:translateY(3px);box-shadow:0 2px 0 var(--lime-d)}
+.btn-ghost-dark{background:rgba(255,255,255,.06);color:#F1F5F9;border-color:rgba(255,255,255,.2)}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--navy);box-shadow:3px 3px 0 var(--navy)}
+.btn-ghost:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--navy)}
+.btn-sm{padding:9px 16px;font-size:.86rem;border-radius:11px}
 
 /* header */
-header{
-  position:sticky;top:0;z-index:80;
-  background:rgba(8,17,36,.88);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line-dark);
-}
-.nav{display:flex;align-items:center;gap:20px;height:70px}
-.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:1.28rem;color:#fff;letter-spacing:-.02em}
+header{position:sticky;top:0;z-index:80;background:rgba(8,17,36,.92);backdrop-filter:blur(14px);border-bottom:1.5px solid var(--line-d)}
+.nav{display:flex;align-items:center;gap:18px;height:70px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:1.3rem;color:#fff;letter-spacing:-.02em}
 .brand span{color:#38BDF8}
-.brand svg{width:32px;height:32px;flex:none}
+.brand svg{width:34px;height:34px;flex:none}
 .nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
-.nav-links a{
-  font-size:.88rem;font-weight:500;color:#CBD5E1;
-  padding:7px 12px;border-radius:8px;transition:color .2s,background .2s;
-}
-.nav-links a:hover{color:#fff;background:rgba(255,255,255,.07)}
-.nav-links a.active{color:#fff;background:rgba(37,99,255,.22)}
-.burger{display:none;margin-left:auto;width:42px;height:42px;border-radius:10px;border:1px solid var(--line-dark);background:rgba(255,255,255,.05);flex-direction:column;align-items:center;justify-content:center;gap:5px}
-.burger span{width:18px;height:2px;background:#fff;border-radius:2px;transition:.25s}
-.mobile-menu{display:none;background:var(--navy);border-top:1px solid var(--line-dark);padding:14px 24px 24px}
-.mobile-menu.open{display:grid;gap:4px}
-.mobile-menu a{color:#E2E8F0;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.07);font-weight:600}
+.nav-links a{font-size:.88rem;font-weight:600;color:#CBD5E1;padding:7px 12px;border-radius:999px;transition:.2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav-links a.active{color:var(--ink);background:var(--lime)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:11px;border:1.5px solid var(--line-d);background:rgba(255,255,255,.06);flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{width:19px;height:2px;background:#fff;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;background:var(--navy);border-top:1px solid var(--line-d);padding:12px 22px 22px}
+.mobile-menu.open{display:grid;gap:2px}
+.mobile-menu a{color:#E2E8F0;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-weight:600}
 .mobile-menu .btn{margin-top:12px;width:100%}
 
-/* sections */
-section{padding:88px 0}
+section{padding:80px 0;position:relative}
 .dark-band{
-  background:radial-gradient(ellipse at 78% 10%,rgba(37,99,255,.22),transparent 48%),
-             radial-gradient(ellipse at 12% 90%,rgba(124,58,237,.16),transparent 45%),
+  background:radial-gradient(ellipse at 80% 10%,rgba(37,99,255,.26),transparent 46%),
+             radial-gradient(ellipse at 10% 90%,rgba(124,58,237,.18),transparent 46%),
+             radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/28px 28px,
              var(--navy);
   color:#F8FAFC;
 }
-.white-band{background:#fff;border-block:1px solid var(--line)}
-.sec-head{display:grid;gap:14px;margin-bottom:44px;max-width:660px}
+.white-band{background:#fff;border-block:1.5px solid var(--line)}
+.blue-band{
+  background-color:var(--blue);color:#fff;
+  background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);
+  background-size:40px 40px;border-block:2px solid var(--navy);
+}
+.blue-band h2,.blue-band h3{color:#fff}
+.sec-head{display:grid;gap:12px;margin-bottom:38px;max-width:650px}
 .sec-head.center{text-align:center;justify-items:center;margin-inline:auto}
 
 /* hero */
-.hero{padding:76px 0 84px;position:relative;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
-.hero-copy{display:grid;gap:22px;justify-items:start}
+.hero{padding:64px 0 56px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.hero-copy{display:grid;gap:20px;justify-items:start}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;padding-top:4px}
-.hero-meta{display:flex;gap:20px;flex-wrap:wrap;font-size:.86rem;color:#94A3B8;padding-top:8px}
-.hero-meta span{display:inline-flex;align-items:center;gap:7px}
-.hero-meta i{width:6px;height:6px;border-radius:50%;background:#0EA5FF}
-.hero-media{
-  position:relative;border-radius:24px;overflow:hidden;
-  border:1px solid rgba(255,255,255,.14);
-  box-shadow:0 36px 80px -28px rgba(0,0,0,.75),0 0 60px -20px rgba(37,99,255,.45);
-}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;font-size:.86rem;color:#94A3B8}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta i{width:6px;height:6px;border-radius:50%;background:var(--lime)}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;border:2px solid rgba(255,255,255,.16);box-shadow:0 36px 80px -28px rgba(0,0,0,.8),0 0 60px -20px rgba(37,99,255,.5)}
 .hero-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.hero-badge{
-  position:absolute;left:18px;bottom:18px;
-  background:rgba(8,17,36,.82);backdrop-filter:blur(12px);
-  border:1px solid rgba(255,255,255,.16);border-radius:14px;
-  padding:10px 14px;display:flex;align-items:center;gap:10px;
-  color:#F8FAFC;font-size:.82rem;font-weight:600;
-}
-.hero-badge .pulse{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 12px #22C55E}
+.hero-chip{position:absolute;left:16px;bottom:16px;background:rgba(8,17,36,.88);backdrop-filter:blur(10px);border:1.5px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 14px;display:inline-flex;align-items:center;gap:8px;color:#fff;font-size:.8rem;font-weight:700}
+.hero-chip .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
 
-/* stat strip */
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px;padding-top:34px;border-top:1px solid var(--line-dark)}
-.metric strong{font-family:var(--display);font-size:clamp(1.6rem,2.6vw,2.15rem);color:#fff;display:block;line-height:1.1}
-.metric span{font-size:.84rem;color:#94A3B8}
+/* Marketian dual-ticker ribbons */
+.ribbons{position:relative;padding:20px 0 28px;overflow:hidden;background:var(--bg)}
+.ribbon{width:112%;margin-left:-6%;padding:12px 0;border-block:2px solid var(--navy);display:flex;overflow:hidden}
+.ribbon-dark{background:var(--navy);color:#fff;transform:rotate(-1.1deg);position:relative;z-index:2}
+.ribbon-lime{background:var(--lime);color:var(--ink);transform:rotate(.9deg);margin-top:8px;position:relative;z-index:1}
+.ribbon-track{display:flex;width:max-content;animation:scrollX 24s linear infinite}
+.ribbon-lime .ribbon-track{animation:scrollXR 28s linear infinite}
+.ribbon span{font-family:var(--display);font-weight:800;font-size:1.05rem;padding:0 18px;white-space:nowrap;display:inline-flex;align-items:center;gap:24px}
+.ribbon-dark span::after{content:"✦";color:#38BDF8}
+.ribbon-lime span::after{content:"●";color:var(--blue);font-size:.6rem}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+@keyframes scrollXR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 
 /* grids & cards */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{
-  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
-  padding:26px;display:grid;gap:12px;align-content:start;
-  transition:transform .24s var(--ease),border-color .24s,box-shadow .24s;
-}
-.card p{color:var(--ink-2);font-size:.93rem}
-a.card:hover{transform:translateY(-4px);border-color:rgba(37,99,255,.45);box-shadow:0 20px 40px -24px rgba(15,23,42,.22)}
-.icon{
-  width:44px;height:44px;border-radius:12px;
-  background:rgba(37,99,255,.08);color:var(--blue);
-  display:grid;place-items:center;
-}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+
+.stat{border:2px solid var(--navy);border-radius:22px;padding:24px 20px;box-shadow:5px 5px 0 var(--navy);display:grid;gap:6px;transition:transform .2s var(--spring)}
+.stat:hover{transform:translate(-2px,-3px)}
+.stat strong{font-family:var(--display);font-size:2.3rem;line-height:1;letter-spacing:-.04em}
+.stat span{font-size:.88rem;color:var(--ink-2);font-weight:600}
+.p1{background:#DBEAFE}.p2{background:#E0F2FE}.p3{background:#EDE9FE}.p4{background:#ECFCCB}
+
+.card{background:var(--surface);border:2px solid var(--navy);border-radius:20px;padding:24px;box-shadow:4px 4px 0 var(--navy);display:grid;gap:10px;align-content:start;transition:transform .2s var(--spring),box-shadow .2s,border-color .2s}
+.card p{color:var(--ink-2);font-size:.92rem}
+a.card:hover{transform:translate(-3px,-3px);border-color:var(--blue);box-shadow:7px 7px 0 var(--blue)}
+.icon{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--navy);background:var(--blue-l);color:var(--blue);display:grid;place-items:center}
 .icon svg{width:21px;height:21px}
-.card .more{margin-top:auto;padding-top:6px;font-size:.86rem;font-weight:600;color:var(--blue)}
+.card .more{margin-top:auto;padding-top:6px;font-size:.86rem;font-weight:800;color:var(--blue)}
 
-.card-dark{
-  background:rgba(255,255,255,.04);border:1px solid var(--line-dark);
-  border-radius:var(--r);padding:26px;display:grid;gap:12px;
-}
-.card-dark p{color:#94A3B8;font-size:.93rem}
+/* quiz */
+.quiz-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}
+.q-opts{display:grid;gap:10px}
+.q-opt{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:var(--ink);border:2px solid var(--navy);border-radius:15px;padding:14px 18px;font-weight:700;font-size:.96rem;box-shadow:0 4px 0 rgba(8,17,36,.35);transition:.18s}
+.q-opt[aria-pressed="true"]{background:var(--lime);transform:translateY(-2px);box-shadow:0 5px 0 var(--navy)}
+.q-result{margin-top:14px;background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:18px;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.q-result small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.1em;color:#94A3B8}
+.q-result strong{font-family:var(--display);font-size:1.4rem;color:var(--lime);display:block}
+.q-result p{font-size:.86rem;color:#CBD5E1;max-width:40ch}
 
-/* split showcase */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.media-card{
-  border-radius:24px;overflow:hidden;border:1px solid var(--line);
-  box-shadow:0 28px 60px -30px rgba(15,23,42,.3);
-}
-.dark-band .media-card{border-color:rgba(255,255,255,.14);box-shadow:0 30px 70px -26px rgba(0,0,0,.65)}
+/* comparison toggle */
+.cmp-wrap{display:flex;justify-content:center;margin-bottom:28px}
+.cmp-toggle{display:inline-flex;background:#fff;border:2px solid var(--navy);border-radius:999px;padding:4px;box-shadow:4px 4px 0 var(--navy);gap:4px}
+.cmp-toggle button{border:0;background:transparent;border-radius:999px;padding:10px 20px;font-weight:800;font-size:.9rem;color:var(--ink-2)}
+.cmp-toggle button.active{background:var(--navy);color:#fff}
+.cmp-toggle.ai button.active{background:var(--blue);color:#fff}
+.cmp-grid{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:stretch}
+.gauge{background:#fff;border:2px solid var(--navy);border-radius:22px;padding:28px 22px;box-shadow:6px 6px 0 var(--navy);display:grid;justify-items:center;align-content:center;text-align:center;gap:12px}
+.g-bar{width:100%;height:16px;background:#E2E8F0;border:2px solid var(--navy);border-radius:999px;overflow:hidden}
+.g-fill{height:100%;width:18%;background:var(--red);transition:width .5s var(--spring),background .3s}
+.gauge.on .g-fill{width:100%;background:var(--green)}
+.cmp-rows{display:grid;gap:10px}
+.cmp-row{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#fff;border:1.5px solid var(--line);font-weight:600;font-size:.94rem}
+.cmp-row.on{background:#F0F6FF;border-color:#93C5FD}
+.cmp-dot{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:900;font-size:.82rem;border:1.5px solid var(--navy);background:#FEE2E2;color:#DC2626}
+.cmp-row.on .cmp-dot{background:var(--green);color:#fff}
+
+/* splits, media, chat, terminal, voice */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.media-card{border-radius:22px;overflow:hidden;border:2px solid var(--navy);box-shadow:6px 6px 0 var(--navy)}
+.dark-band .media-card{border-color:rgba(255,255,255,.16);box-shadow:0 28px 60px -24px rgba(0,0,0,.75)}
 .media-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
-
-.check{list-style:none;margin:0;padding:0;display:grid;gap:11px}
-.check li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.check li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink-2);font-weight:500}
 .dark-band .check li{color:#CBD5E1}
-.check li::before{
-  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
-  background:rgba(37,99,255,.12);color:var(--blue);
-  display:grid;place-items:center;font-size:.74rem;font-weight:800;margin-top:2px;
-}
-.dark-band .check li::before{background:rgba(14,165,255,.18);color:#38BDF8}
+.check li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.74rem;font-weight:900;margin-top:2px}
+.dark-band .check li::before{background:var(--lime);color:var(--ink)}
 
-/* live demo chat */
-.chat-box{
-  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);
-  border-radius:22px;padding:20px;display:grid;gap:10px;
-}
-.chat-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08);font-size:.82rem;color:#94A3B8}
-.chat-head b{color:#fff;font-family:var(--display)}
-.msg{max-width:86%;padding:10px 14px;border-radius:14px;font-size:.88rem;line-height:1.45}
-.msg.u{background:rgba(255,255,255,.08);color:#E2E8F0;justify-self:start;border-bottom-left-radius:4px}
-.msg.a{background:linear-gradient(135deg,#2563FF,#1D4ED8);color:#fff;justify-self:end;border-bottom-right-radius:4px}
+.term{background:#050B18;border:2px solid rgba(255,255,255,.16);border-radius:20px;overflow:hidden;font-family:var(--mono);font-size:.83rem;line-height:1.68;color:#E2E8F0}
+.term-top{background:#0F1A33;padding:10px 14px;display:flex;align-items:center;gap:7px;border-bottom:1px solid rgba(255,255,255,.08)}
+.term-top i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.term-body{padding:18px 20px;min-height:178px}
+.t-lime{color:var(--lime)}.t-cyan{color:#38BDF8}.t-mute{color:#94A3B8}
+
+.voice-box{background:#fff;border:2px solid var(--navy);border-radius:22px;padding:24px;box-shadow:5px 5px 0 var(--navy);display:grid;gap:14px}
+.v-line{padding:10px 13px;border-radius:12px;font-size:.88rem;background:var(--bg);color:var(--ink-2);border:1.5px solid var(--line);opacity:.65;transition:.3s}
+.v-line.on{opacity:1;color:var(--ink);background:var(--blue-l);border-color:var(--blue)}
+.v-line b{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);display:block}
+
+/* levels */
+.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.lvl{background:#fff;border:2px solid var(--navy);border-radius:20px;padding:22px 16px;text-align:center;box-shadow:4px 4px 0 var(--navy);display:grid;gap:8px;justify-items:center;align-content:start}
+.lvl-n{width:50px;height:50px;border-radius:14px;border:2px solid var(--navy);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.25rem;color:#fff;background:var(--blue)}
+.lvl:nth-child(2) .lvl-n{background:var(--violet)}
+.lvl:nth-child(3) .lvl-n{background:var(--cyan);color:var(--ink)}
+.lvl:nth-child(4) .lvl-n{background:#0D1B3E}
+.lvl:nth-child(5) .lvl-n{background:var(--lime);color:var(--ink)}
+.lvl p{font-size:.84rem;color:var(--ink-2)}
 
 /* tabs */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.tab{
-  padding:8px 16px;border-radius:999px;font-size:.86rem;font-weight:600;
-  background:#fff;border:1px solid var(--line);color:var(--ink-2);transition:.2s;
-}
-.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.tab-panel{
-  background:var(--bg);border:1px solid var(--line);border-radius:20px;
-  padding:28px;display:grid;gap:12px;
-}
-.quote-reply{font-family:var(--display);font-size:clamp(1.1rem,2vw,1.38rem);font-weight:600;color:var(--ink);line-height:1.38}
-
-/* voice box */
-.voice-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:16px}
-.voice-lines{display:grid;gap:8px}
-.v-line{padding:10px 14px;border-radius:12px;font-size:.88rem;background:var(--bg);color:var(--ink-2);opacity:.65;transition:.3s}
-.v-line.on{opacity:1;color:var(--ink);background:rgba(37,99,255,.08);border-left:3px solid var(--blue)}
-.v-line b{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);display:block}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:9px 17px;border-radius:999px;font-size:.86rem;font-weight:700;background:#fff;border:2px solid var(--navy);color:var(--ink);box-shadow:2px 2px 0 var(--navy)}
+.tab[aria-selected="true"]{background:var(--lime);color:var(--ink)}
+.tab-panel{background:var(--bg);border:2px solid var(--navy);border-radius:20px;padding:26px;box-shadow:5px 5px 0 var(--navy);display:grid;gap:10px}
+.quote-reply{font-family:var(--display);font-size:clamp(1.1rem,2vw,1.38rem);font-weight:700;color:var(--ink)}
 
 /* faq */
 .faq-list{display:grid;gap:12px;max-width:780px;margin:0 auto}
-details{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s}
-details[open]{border-color:rgba(37,99,255,.45)}
-summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--display);font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:14px}
+details{background:#fff;border:2px solid var(--navy);border-radius:16px;box-shadow:3px 3px 0 var(--navy);overflow:hidden}
+details[open]{border-color:var(--blue);box-shadow:5px 5px 0 var(--blue)}
+summary{list-style:none;cursor:pointer;padding:18px 20px;font-family:var(--display);font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:14px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--blue);font-size:1.3rem;font-weight:500;transition:transform .25s}
+summary::after{content:"+";color:var(--blue);font-size:1.35rem;font-weight:800;transition:transform .2s}
 details[open] summary::after{transform:rotate(45deg)}
-.ans{padding:0 22px 18px;color:var(--ink-2);font-size:.94rem}
+.ans{padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
 
-/* cta band */
-.cta-box{
-  border-radius:28px;padding:clamp(42px,6vw,74px) clamp(24px,5vw,56px);
-  background:radial-gradient(circle at 85% 20%,rgba(14,165,255,.28),transparent 45%),
-             radial-gradient(circle at 12% 85%,rgba(124,58,237,.22),transparent 45%),
-             var(--navy);
-  color:#fff;text-align:center;display:grid;justify-items:center;gap:18px;
-  border:1px solid rgba(255,255,255,.12);
-}
+/* cta */
+.cta-box{border-radius:28px;padding:clamp(44px,6vw,72px) clamp(24px,5vw,52px);background:radial-gradient(circle at 82% 18%,rgba(14,165,255,.32),transparent 45%),radial-gradient(circle at 12% 85%,rgba(198,244,50,.18),transparent 42%),var(--navy);color:#fff;text-align:center;display:grid;justify-items:center;gap:16px;border:2px solid var(--navy);box-shadow:8px 8px 0 var(--blue)}
 .cta-box p{color:#CBD5E1;max-width:48ch}
 
 /* page hero */
-.page-hero{padding:68px 0 56px}
-.page-hero .wrap{display:grid;gap:14px;justify-items:start}
+.page-hero{padding:60px 0 48px}
+.page-hero .wrap{display:grid;gap:12px;justify-items:start}
 .crumb{font-size:.82rem;color:#94A3B8}
 .crumb a{color:#7DD3FC}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.step-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:10px}
-.step-num{font-family:var(--display);font-weight:800;font-size:.84rem;color:var(--blue);letter-spacing:.08em}
+/* portrait */
+.portrait{border-radius:24px;overflow:hidden;border:2px solid var(--navy);box-shadow:7px 7px 0 var(--navy);max-width:380px;width:100%;background:#0D1117}
+.portrait img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top}
 
-/* founder */
-.portrait{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#EEF2F7;max-width:390px;width:100%}
-.portrait img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:top}
-
-/* form */
+/* form + feedback */
 form{display:grid;gap:14px}
 .field{display:grid;gap:6px}
-.field label{font-size:.86rem;font-weight:600}
-.field input,.field select,.field textarea{
-  font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);
-  background:var(--bg);color:var(--ink);transition:border-color .2s,box-shadow .2s;
-}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(37,99,255,.12)}
+.field label{font-size:.86rem;font-weight:700}
+.field input,.field select,.field textarea{font:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);background:#fff}
 .field textarea{min-height:110px;resize:vertical}
+.form-msg{padding:12px 14px;border-radius:12px;font-size:.88rem;font-weight:600;display:none}
+.form-msg.err{display:block;background:#FEE2E2;color:#991B1B;border:1.5px solid #FCA5A5}
+.form-msg.ok{display:block;background:#DCFCE7;color:#166534;border:1.5px solid #86EFAC}
 
 /* footer */
-footer{background:var(--navy);color:#94A3B8;padding:64px 0 32px;border-top:1px solid var(--line-dark)}
-.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px;border-bottom:1px solid var(--line-dark)}
-footer h4{color:#fff;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px}
+footer{background:var(--navy);color:#94A3B8;padding:56px 0 28px;border-top:2px solid var(--navy)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;padding-bottom:34px;border-bottom:1px solid var(--line-d)}
+footer h4{color:#fff;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer ul a{font-size:.9rem;transition:color .2s}
-footer ul a:hover{color:#fff}
-.foot-base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:.84rem}
+footer ul a:hover{color:var(--lime)}
+.foot-base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;font-size:.84rem}
 
-#app.fade{animation:fadeIn .35s var(--ease)}
-@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#app.fade{animation:fadeIn .32s var(--ease)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}.ribbon-track{animation:none;flex-wrap:wrap;width:auto}}
 @media(max-width:1020px){
-  .nav-links,.nav .nav-cta{display:none}
-  .burger{display:flex}
-  .hero-grid,.split{grid-template-columns:1fr}
-  .grid4,.steps,.metrics{grid-template-columns:1fr 1fr}
-  .grid3{grid-template-columns:1fr 1fr}
-  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-links,.nav .nav-cta{display:none}.burger{display:flex}
+  .hero-grid,.split,.quiz-grid,.cmp-grid{grid-template-columns:1fr}
+  .grid4,.grid3{grid-template-columns:1fr 1fr}.levels{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  section{padding:64px 0}
-  .hero{padding:48px 0 60px}
-  .grid2,.grid3,.grid4,.steps,.metrics,.foot-grid{grid-template-columns:1fr}
+  section{padding:58px 0}.hero{padding:44px 0 42px}
+  .grid2,.grid3,.grid4,.levels,.foot-grid{grid-template-columns:1fr}
   .hero-cta .btn{width:100%}
+  .cmp-toggle button{padding:9px 14px;font-size:.84rem}
 }
 </style>
 </head>
@@ -323,7 +282,7 @@ footer ul a:hover{color:#fff}
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Main"></nav>
     <a class="btn btn-primary btn-sm nav-cta" href="#/contact">Book a Call →</a>
-    <button class="burger" id="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile"></nav>
 </header>
@@ -331,23 +290,23 @@ footer ul a:hover{color:#fff}
 <footer id="siteFooter"></footer>
 
 <script>
-var EMAIL='info@bizvaai.com';
+var EMAIL='info@bizvaai.com',PHONE='+917023157042',WA='https://wa.me/917023157042';
 function mail(s){return 'mailto:'+EMAIL+'?subject='+encodeURIComponent(s);}
 var NAV=[['home','Home'],['services','Services'],['industries','Industries'],['demos','Demos'],['pricing','Pricing'],['about','About'],['contact','Contact']];
 var ICONS={
- web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>',
- support:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/></svg>',
- sales:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
- wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>',
- follow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg>',
- review:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.2 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.8L12 3Z"/></svg>',
- voice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>',
- care:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg>'
+ web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>',
+ support:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/></svg>',
+ sales:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>',
+ follow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg>',
+ review:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.2 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.8L12 3Z"/></svg>',
+ voice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>',
+ care:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg>'
 };
 
 var SERVICES=[
- {slug:'premium-websites',icon:'web',name:'Premium Websites',short:'Fast, mobile-first sites wired with AI chat & booking.',img:'assets/web-studio.webp',h1:'Websites built to convert.',points:['Mobile-first & lightning fast','AI chat agent integrated','Booking & lead capture ready','Basic local SEO setup'],who:'Local & online businesses upgrading from static pages.'},
- {slug:'ai-support-agents',icon:'support',name:'AI Support Agents',short:'Instant replies to repeat customer questions, 24/7.',img:'assets/whatsapp-hub.webp',h1:'Answer faster. Sleep better.',points:['Trained on your approved FAQs','Website or WhatsApp ready','Natural Hindi, English & Hinglish','Clean human handoff'],who:'Clinics, coaching institutes & retail teams.'},
+ {slug:'premium-websites',icon:'web',name:'Premium Websites',short:'Fast, mobile-first sites wired with AI chat & booking.',img:'assets/web-studio.webp',h1:'Websites built to convert.',points:['Mobile-first & fast loading','AI chat agent integrated','Booking & lead capture ready','Clean local SEO setup'],who:'Local & online businesses upgrading from static pages.'},
+ {slug:'ai-support-agents',icon:'support',name:'AI Support Agents',short:'Instant replies to repeat customer questions, 24/7.',img:'assets/whatsapp-hub.webp',h1:'Answer faster. Sleep better.',points:['Trained on your approved FAQs','Website or WhatsApp ready','Hindi, English & Hinglish','Clean human handoff'],who:'Clinics, coaching institutes & retail teams.'},
  {slug:'ai-sales-lead-agents',icon:'sales',name:'AI Sales Agents',short:'Qualify enquiries automatically before handover.',img:'assets/hero-system.webp',h1:'Talk to serious leads first.',points:['Smart qualifying questions','Name, budget & timing capture','Email or CRM routing','Polite, consultative tone'],who:'Real estate, coaches & service brands.'},
  {slug:'whatsapp-automation',icon:'wa',name:'WhatsApp Automation',short:'Structured menus, PDFs & slot requests on WhatsApp.',img:'assets/whatsapp-hub.webp',h1:'Automate your busiest channel.',points:['Official setup guidance','Interactive chat flows','Auto PDF & menu delivery','You keep your number'],who:'Salons, clinics & local businesses in India.'},
  {slug:'follow-up-automation',icon:'follow',name:'Follow-up Automation',short:'Timely reminders so warm leads never go cold.',img:'assets/hero-system.webp',h1:'Stay top of mind automatically.',points:['Multi-step polite nudges','Custom timing rules','Stops on reply or booking','Zero spam approach'],who:'High-value services with longer decisions.'},
@@ -355,6 +314,18 @@ var SERVICES=[
  {slug:'ai-voice-agents',icon:'voice',name:'AI Voice Agents',short:'Digital receptionists that answer calls & log requests.',img:'assets/voice-orb.webp',h1:'Never miss an important call.',points:['Natural voice options','Scripted call flows','Transcripts & summaries','Urgent call routing'],who:'Busy clinics & solo practitioners.'},
  {slug:'monthly-ai-care',icon:'care',name:'Monthly AI Care',short:'Updates, monitoring & clear monthly reporting.',img:'assets/web-studio.webp',h1:'Kept sharp every month.',points:['Pricing & FAQ updates','Accuracy monitoring','Simple activity reports','Ongoing scope support'],who:'Teams wanting a fully managed setup.'}
 ];
+
+var QUIZ=[
+ ['💬','Late-night WhatsApp messages wait till morning','whatsapp-automation','WhatsApp Automation','Instant menus, FAQs & slot requests while you keep your number.'],
+ ['📞','Calls go missed when we’re with clients','ai-voice-agents','AI Voice Agents','Answers common calls, captures details & notes booking times.'],
+ ['🎯','Too many unqualified leads waste time','ai-sales-lead-agents','AI Sales Agents','Filters budget, timing & fit before handing over to your team.'],
+ ['🌐','Website looks old & misses bookings','premium-websites','Premium Websites','Fast, mobile-first site wired directly to AI & booking.']
+];
+
+var CMP={
+ manual:{emoji:'😴',pct:18,status:'Reply speed: buffering...',on:false,rows:['After-hours messages sit unread till morning','Staff repeat the same fee & timing replies daily','Unqualified leads crowd out serious buyers','No automatic follow-up on paused chats','Hard to track which enquiries slipped']},
+ ai:{emoji:'⚡',pct:100,status:'System: fully charged ⚡',on:true,rows:['First reply goes out 24/7 — even at 10:15 PM','Approved FAQs answered instantly on WhatsApp','Leads qualified politely before handover','Follow-up nudges run on agreed rules','Clear human handoff whenever needed']}
+};
 
 var TABS=[
  ['Clinics','Patient asks if Dr. Sharma is in today.','Dr. Sharma is available 4 PM–7 PM today. Shall I note a preferred slot?'],
@@ -372,158 +343,181 @@ var FAQS=[
 
 function cardSvc(s){return '<a class="card" href="#/services/'+s.slug+'"><div class="icon">'+ICONS[s.icon]+'</div><h3>'+s.name+'</h3><p>'+s.short+'</p><span class="more">Explore →</span></a>';}
 function ctaBand(title,sub){
- return '<section style="padding-top:20px"><div class="wrap"><div class="cta-box"><span class="eyebrow dark"><span class="dot"></span>Let’s Build</span><h2>'+title+'</h2><p>'+sub+'</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" href="'+mail('Project Enquiry — BizvaAI')+'">Email info@bizvaai.com →</a><a class="btn btn-ghost-dark" href="#/demos">View Demos</a></div></div></div></section>';
+ return '<section style="padding-top:18px"><div class="wrap"><div class="cta-box"><span class="eyebrow dark"><span class="dot"></span>Ready for liftoff?</span><h2>'+title+'</h2><p>'+sub+'</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-lime" href="'+WA+'" target="_blank" rel="noopener">Chat on WhatsApp →</a><a class="btn btn-ghost-dark" href="'+mail('Project Enquiry — BizvaAI')+'">Email info@bizvaai.com</a></div></div></div></section>';
 }
 
 function pageHome(){
- return '<section class="dark-band hero"><div class="wrap">'
- +'<div class="hero-grid">'
+ var r1=['AI Support Agents','WhatsApp Automation','Premium Websites','AI Voice Agents','Lead Qualification','Follow-up Systems','Review Systems','Monthly AI Care'];
+ var r2=['Clinics','Salons & Spas','Coaching Institutes','Real Estate','Local Services','Retail Shops','Online Brands'];
+ return '<section class="dark-band hero"><div class="wrap hero-grid">'
  +'<div class="hero-copy">'
- +'<span class="eyebrow dark"><span class="dot"></span>AI Company · India</span>'
+ +'<span class="eyebrow dark"><span class="dot"></span>AI Company · Jaipur, India</span>'
  +'<h1>Build. Automate. <span class="grad-text">Scale with AI.</span></h1>'
- +'<p class="sub light">Custom AI agents, WhatsApp automation, voice receptionists, and fast websites built for growing businesses.</p>'
+ +'<p class="sub light">Custom AI agents, WhatsApp automation, voice receptionists, and fast websites built for Indian businesses.</p>'
  +'<div class="hero-cta"><a class="btn btn-primary" href="#/contact">Book a Consultation →</a><a class="btn btn-ghost-dark" href="#/demos">See Live Demos</a></div>'
- +'<div class="hero-meta"><span><i></i>24/7 First Reply</span><span><i></i>Human Handoff Built-in</span><span><i></i>Fixed Quotes</span></div>'
+ +'<div class="hero-meta"><span><i></i>24/7 First Reply</span><span><i></i>Human Handoff</span><span><i></i>Fixed Quotes</span></div>'
  +'</div>'
- +'<div class="hero-media"><img src="assets/hero-system.webp" alt="BizvaAI floating glass workflow system" fetchpriority="high"><div class="hero-badge"><span class="pulse"></span>Enquiries handled around the clock</div></div>'
- +'</div>'
- +'<div class="metrics">'
- +'<div class="metric"><strong>08</strong><span>Core AI Systems</span></div>'
- +'<div class="metric"><strong>07</strong><span>Industries Served</span></div>'
- +'<div class="metric"><strong>24/7</strong><span>After-Hours Reply</span></div>'
- +'<div class="metric"><strong>100%</strong><span>Account Ownership</span></div>'
- +'</div>'
+ +'<div class="hero-media"><img src="assets/hero-system.webp" alt="BizvaAI floating glass AI workflow system"><div class="hero-chip"><span class="pulse"></span>Enquiries handled 24/7</div></div>'
  +'</div></section>'
 
- +'<section class="white-band"><div class="wrap">'
- +'<div class="sec-head center"><span class="eyebrow">Services</span><h2>Everything to automate your front desk.</h2><p class="sub">Start with one focused system or connect them into a complete growth stack.</p></div>'
- +'<div class="grid4">'+SERVICES.map(cardSvc).join('')+'</div>'
- +'</div></section>'
-
- +'<section class="dark-band"><div class="wrap split">'
- +'<div style="display:grid;gap:20px;justify-items:start">'
- +'<span class="eyebrow dark">WhatsApp Automation</span>'
- +'<h2>Turn late-night chats into booked slots.</h2>'
- +'<p class="sub light">Structured menus, instant replies, and clean handoff on the channel your customers already use.</p>'
- +'<ul class="check"><li>Instant reply from approved FAQs</li><li>Menu PDFs &amp; slot preferences logged</li><li>You keep full control of your number</li></ul>'
- +'<a class="btn btn-primary" href="#/services/whatsapp-automation">Explore WhatsApp →</a>'
+ +'<div class="ribbons" aria-hidden="true">'
+ +'<div class="ribbon ribbon-dark"><div class="ribbon-track">'+[0,1].map(function(){return r1.map(function(x){return '<span>'+x+'</span>';}).join('');}).join('')+'</div></div>'
+ +'<div class="ribbon ribbon-lime"><div class="ribbon-track">'+[0,1].map(function(){return r2.map(function(x){return '<span>'+x+'</span>';}).join('');}).join('')+'</div></div>'
  +'</div>'
- +'<div style="display:grid;gap:18px">'
- +'<div class="media-card"><img src="assets/whatsapp-hub.webp" alt="Automated WhatsApp chat bubbles and booking confirmation"></div>'
- +'<div class="chat-box"><div class="chat-head"><b>BizvaAI Demo Flow</b><span>Fictional Example</span></div>'
- +'<div class="msg u">Do you have slots for a consultation tomorrow?</div>'
- +'<div class="msg a">Yes — 11:00 AM and 4:30 PM are open. Which works best?</div>'
- +'<div class="msg u">4:30 PM please.</div>'
- +'<div class="msg a">Noted for 4:30 PM. Our team will confirm shortly.</div>'
- +'</div></div>'
- +'</div></section>'
 
- +'<section class="white-band"><div class="wrap split">'
- +'<div class="media-card"><img src="assets/voice-orb.webp" alt="AI Voice Agent soundwave sphere"></div>'
- +'<div style="display:grid;gap:20px;justify-items:start">'
- +'<span class="eyebrow">AI Voice Agents</span>'
- +'<h2>Every missed call, answered cleanly.</h2>'
- +'<p class="sub">A calm digital receptionist that answers common questions, captures caller details, and routes urgent calls.</p>'
- +'<div class="voice-card" style="width:100%">'
- +'<div class="voice-lines" id="vLines">'
- +'<div class="v-line on"><b>System</b>Thank you for calling. How can I help today?</div>'
- +'<div class="v-line"><b>Caller</b>Can I move my Tuesday slot to Wednesday 4 PM?</div>'
- +'<div class="v-line"><b>System</b>Wednesday 4 PM is open. I’ve noted your request.</div>'
- +'</div>'
- +'<button class="btn btn-ghost btn-sm" type="button" id="voiceBtn">▶ Play Sample Flow</button>'
- +'</div></div></div></section>'
-
- +'<section><div class="wrap">'
- +'<div class="sec-head center"><span class="eyebrow">How It Works</span><h2>Live in four simple steps.</h2></div>'
- +'<div class="steps">'
- +'<div class="step-card"><span class="step-num">01 · SCOPE</span><h3>Quick Discovery</h3><p style="color:var(--ink-2);font-size:.92rem">We map your top enquiries, goals &amp; channels.</p></div>'
- +'<div class="step-card"><span class="step-num">02 · BUILD</span><h3>Custom Setup</h3><p style="color:var(--ink-2);font-size:.92rem">AI trained only on your approved business info.</p></div>'
- +'<div class="step-card"><span class="step-num">03 · TEST</span><h3>Go Live</h3><p style="color:var(--ink-2);font-size:.92rem">Tested together, then connected to your site or WhatsApp.</p></div>'
- +'<div class="step-card"><span class="step-num">04 · CARE</span><h3>Monthly Support</h3><p style="color:var(--ink-2);font-size:.92rem">Updates, checks &amp; clean monthly reporting.</p></div>'
+ +'<section style="padding-top:34px"><div class="wrap"><div class="grid4">'
+ +'<div class="stat p1"><strong>08</strong><span>Core AI Systems</span></div>'
+ +'<div class="stat p2"><strong>07</strong><span>Industries Served</span></div>'
+ +'<div class="stat p3"><strong>24/7</strong><span>Off-Hours Reply</span></div>'
+ +'<div class="stat p4"><strong>100%</strong><span>Your Control</span></div>'
  +'</div></div></section>'
 
  +'<section class="white-band"><div class="wrap">'
- +'<div class="sec-head center"><span class="eyebrow">Industries</span><h2>Built for enquiry-driven businesses.</h2></div>'
- +'<div style="max-width:780px;margin:0 auto"><div class="tabs" id="indTabs">'+TABS.map(function(t,i){return '<button class="tab" data-t="'+i+'" aria-selected="'+(i===0)+'">'+t[0]+'</button>';}).join('')+'</div><div class="tab-panel" id="indPanel"></div></div>'
+ +'<div class="sec-head center"><span class="eyebrow">Services</span><h2>Everything your <span class="hl">front desk needs.</span></h2><p class="sub">Start with one focused system or combine multiple agents under a single fixed quote.</p></div>'
+ +'<div class="grid4">'+SERVICES.map(cardSvc).join('')+'</div>'
  +'</div></section>'
 
- +'<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">FAQ</span><h2>Short answers. No fluff.</h2></div>'
+ +'<section class="blue-band"><div class="wrap quiz-grid">'
+ +'<div style="display:grid;gap:14px;justify-items:start"><span class="eyebrow dark">10-Second Finder</span><h2>Pick your bottleneck. <span class="hl" style="color:var(--ink)">Get your match.</span></h2><p class="sub" style="color:#DBEAFE">Answer one question and see the best starting system for your business.</p></div>'
+ +'<div><div class="q-opts" id="qOpts">'+QUIZ.map(function(q,i){return '<button class="q-opt" type="button" data-q="'+i+'" aria-pressed="'+(i===0)+'"><span>'+q[0]+'&nbsp;&nbsp;'+q[1]+'</span><span>→</span></button>';}).join('')+'</div>'
+ +'<div class="q-result"><div><small>BEST STARTING SYSTEM</small><strong id="qTitle">'+QUIZ[0][3]+'</strong><p id="qDesc">'+QUIZ[0][4]+'</p></div><a class="btn btn-primary btn-sm" id="qLink" href="#/services/'+QUIZ[0][2]+'">Explore →</a></div></div>'
+ +'</div></section>'
+
+ +'<section><div class="wrap">'
+ +'<div class="sec-head center"><span class="eyebrow lime">Side-by-Side</span><h2>Manual chaos vs <span class="hl">BizvaAI.</span></h2></div>'
+ +'<div class="cmp-wrap"><div class="cmp-toggle ai" id="cmpToggle"><button type="button" data-c="manual">Manual Replies</button><button type="button" data-c="ai" class="active">With BizvaAI</button></div></div>'
+ +'<div class="cmp-grid"><div class="gauge on" id="gCard"><div style="font-size:3rem" id="gEmoji">⚡</div><div class="g-bar"><div class="g-fill" id="gFill"></div></div><strong id="gStatus" style="font-family:var(--display);font-size:1.15rem">System: fully charged ⚡</strong></div><div class="cmp-rows" id="cmpRows"></div></div>'
+ +'</div></section>'
+
+ +'<section class="dark-band"><div class="wrap split">'
+ +'<div style="display:grid;gap:18px;justify-items:start"><span class="eyebrow dark">WhatsApp + AI</span><h2>Turn late chats into booked slots.</h2><p class="sub light">Instant replies, PDF menus, and slot logging on WhatsApp — with human handoff built in.</p><ul class="check"><li>Instant reply from approved FAQs</li><li>Menu PDFs &amp; slot notes captured</li><li>You keep full control of your number</li></ul><div class="term" style="width:100%"><div class="term-top"><i style="background:#EF4444"></i><i style="background:#F59E0B"></i><i style="background:#22C55E"></i><span style="margin-left:6px;color:#94A3B8;font-size:.72rem">bizvaai-agent.log</span></div><div class="term-body" id="termBody"></div></div></div>'
+ +'<div class="media-card"><img src="assets/whatsapp-hub.webp" alt="BizvaAI WhatsApp automation and booking visual"></div>'
+ +'</div></section>'
+
+ +'<section class="white-band"><div class="wrap split">'
+ +'<div class="media-card"><img src="assets/voice-orb.webp" alt="BizvaAI AI Voice Agent sphere"></div>'
+ +'<div style="display:grid;gap:18px;justify-items:start"><span class="eyebrow">AI Voice Agents</span><h2>Every missed call, answered cleanly.</h2><p class="sub">A calm digital receptionist that handles common calls and logs scheduling requests 24/7.</p>'
+ +'<div class="voice-box" style="width:100%"><div id="vLines" style="display:grid;gap:8px"><div class="v-line on"><b>System</b>Thank you for calling Glow Clinic. How can I help?</div><div class="v-line"><b>Caller</b>Can I move my Tuesday slot to Wednesday 4 PM?</div><div class="v-line"><b>System</b>Wednesday 4 PM is open. I’ve noted your request.</div></div><button class="btn btn-ghost btn-sm" type="button" id="voiceBtn">▶ Play Sample Flow</button></div></div>'
+ +'</div></section>'
+
+ +'<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">How It Works</span><h2>Live in <span class="hl">level-by-level</span> steps.</h2></div>'
+ +'<div class="levels">'
+ +'<div class="lvl"><div class="lvl-n">01</div><h3>Scope</h3><p>Map top enquiries &amp; goals.</p></div>'
+ +'<div class="lvl"><div class="lvl-n">02</div><h3>Build</h3><p>Train AI on your business info.</p></div>'
+ +'<div class="lvl"><div class="lvl-n">03</div><h3>Test</h3><p>Verify tone &amp; handoff rules.</p></div>'
+ +'<div class="lvl"><div class="lvl-n">04</div><h3>Launch</h3><p>Go live on web &amp; WhatsApp.</p></div>'
+ +'<div class="lvl"><div class="lvl-n">★</div><h3>Care</h3><p>Updates &amp; monthly reports.</p></div>'
+ +'</div></div></section>'
+
+ +'<section class="white-band"><div class="wrap"><div class="sec-head center"><span class="eyebrow">Industries</span><h2>See it in your industry.</h2></div>'
+ +'<div style="max-width:780px;margin:0 auto"><div class="tabs" id="indTabs">'+TABS.map(function(t,i){return '<button class="tab" type="button" data-t="'+i+'" aria-selected="'+(i===0)+'">'+t[0]+'</button>';}).join('')+'</div><div class="tab-panel" id="indPanel"></div></div></div></section>'
+
+ +'<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">FAQ</span><h2>Short answers. Zero fluff.</h2></div>'
  +'<div class="faq-list">'+FAQS.map(function(f){return '<details><summary>'+f[0]+'</summary><div class="ans">'+f[1]+'</div></details>';}).join('')+'</div></div></section>'
 
- +ctaBand('Ready to automate your enquiries?','Send your business requirements for a clear, fixed-price proposal.');
+ +ctaBand('Let’s automate your enquiries.','Talk directly with the founder for a clear, fixed-price plan.');
 }
 
 function pageServices(){
  return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Services</span><h1>8 systems built for growth.</h1><p class="sub light">Modular AI &amp; web solutions designed around real Indian business workflows.</p></div></section>'
  +'<section><div class="wrap"><div class="grid4">'+SERVICES.map(cardSvc).join('')+'</div></div></section>'
- +ctaBand('Not sure where to start?','Email your main challenge and we’ll suggest the leanest starting build.');
+ +ctaBand('Not sure where to start?','Message us your main challenge for the leanest starting build.');
 }
-
 function pageService(s){
  return '<section class="dark-band page-hero"><div class="wrap"><p class="crumb"><a href="#/home">Home</a> / <a href="#/services">Services</a> / '+s.name+'</p><span class="eyebrow dark">'+s.name+'</span><h1>'+s.h1+'</h1><p class="sub light">'+s.short+'</p></div></section>'
  +'<section><div class="wrap split"><div class="media-card"><img src="'+s.img+'" alt="'+s.name+'"></div>'
- +'<div style="display:grid;gap:18px;justify-items:start"><span class="eyebrow">What’s Included</span><ul class="check">'+s.points.map(function(p){return '<li>'+p+'</li>';}).join('')+'</ul><p class="sub" style="font-size:.95rem"><strong>Best for:</strong> '+s.who+'</p><a class="btn btn-primary" href="'+mail(s.name+' Quote — BizvaAI')+'">Request Quote →</a></div></div></section>'
- +ctaBand('Start with '+s.name+'.','Clear scope, fixed quote, and full handover terms agreed upfront.');
+ +'<div style="display:grid;gap:16px;justify-items:start"><span class="eyebrow">What’s Included</span><ul class="check">'+s.points.map(function(p){return '<li>'+p+'</li>';}).join('')+'</ul><p class="sub" style="font-size:.94rem"><strong>Best for:</strong> '+s.who+'</p><a class="btn btn-primary" href="'+mail(s.name+' Quote — BizvaAI')+'">Request Quote →</a></div></div></section>'
+ +ctaBand('Start with '+s.name+'.','Clear scope, fixed quote, and written ownership terms upfront.');
 }
-
 function pageIndustries(){
  var list=[['Clinics & Healthcare','Appointment requests, timings & feedback flows.'],['Salons & Spas','Service menus, pricing & slot booking on WhatsApp.'],['Coaching & Education','Batch details, syllabus PDFs & counselor calls.'],['Real Estate','Budget, location & BHK qualification before calls.'],['Local Services','Fast address capture & job scheduling.'],['Retail & Online','Order updates, stock info & support replies.']];
- return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Industries</span><h1>Tailored to your business.</h1><p class="sub light">Every industry gets its own conversation flow, tone, and handoff rules.</p></div></section>'
+ return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Industries</span><h1>Tailored to your business.</h1><p class="sub light">Custom conversation flows, tone, and handoff rules per industry.</p></div></section>'
  +'<section><div class="wrap"><div class="grid3">'+list.map(function(x){return '<div class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>';}).join('')+'</div></div></section>'
- +ctaBand('Your industry, your rules.','Tell us what customers ask most and we’ll design the flow.');
+ +ctaBand('Your industry, your rules.','Tell us your top 5 customer questions and we’ll map the flow.');
 }
-
 function pageDemos(){
- return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Demos</span><h1>See BizvaAI in action.</h1><p class="sub light">Fictional sample flows showing how automated replies feel for your customers.</p></div></section>'
+ return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Demos</span><h1>See BizvaAI in action.</h1><p class="sub light">Fictional sample flows showing how automated replies feel.</p></div></section>'
  +'<section class="white-band"><div class="wrap grid2">'
- +'<div class="card"><h3>Salon Booking</h3><p>Customer asks for a facial slot → AI shares timings → logs preference cleanly.</p><div class="media-card" style="box-shadow:none;margin-top:8px"><img src="assets/whatsapp-hub.webp" alt="WhatsApp demo"></div></div>'
- +'<div class="card"><h3>Clinic Voice Receptionist</h3><p>Caller reschedules appointment → AI confirms name &amp; slot → updates team.</p><div class="media-card" style="box-shadow:none;margin-top:8px"><img src="assets/voice-orb.webp" alt="Voice demo"></div></div>'
+ +'<div class="card"><h3>Salon Booking</h3><p>Customer asks for a slot → AI shares timings → logs preference cleanly.</p><div class="media-card" style="box-shadow:none;margin-top:6px"><img src="assets/whatsapp-hub.webp" alt="WhatsApp demo"></div></div>'
+ +'<div class="card"><h3>Clinic Voice Receptionist</h3><p>Caller reschedules appointment → AI confirms name &amp; slot → updates team.</p><div class="media-card" style="box-shadow:none;margin-top:6px"><img src="assets/voice-orb.webp" alt="Voice demo"></div></div>'
  +'</div></section>'
- +'<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">Try Scenarios</span><h2>Interactive industry replies.</h2></div><div style="max-width:780px;margin:0 auto"><div class="tabs" id="indTabs">'+TABS.map(function(t,i){return '<button class="tab" data-t="'+i+'" aria-selected="'+(i===0)+'">'+t[0]+'</button>';}).join('')+'</div><div class="tab-panel" id="indPanel"></div></div></div></section>'
- +ctaBand('Want a custom demo for your business?','Email info@bizvaai.com with your website or top 5 FAQs.');
+ +'<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">Try Scenarios</span><h2>Interactive industry replies.</h2></div><div style="max-width:780px;margin:0 auto"><div class="tabs" id="indTabs">'+TABS.map(function(t,i){return '<button class="tab" type="button" data-t="'+i+'" aria-selected="'+(i===0)+'">'+t[0]+'</button>';}).join('')+'</div><div class="tab-panel" id="indPanel"></div></div></div></section>'
+ +ctaBand('Want a custom demo?','Send your website or top FAQs on WhatsApp or email.');
 }
-
 function pagePricing(){
- return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Pricing</span><h1>Simple, transparent investment.</h1><p class="sub light">Fixed quote for the build. Optional monthly plan for ongoing care.</p></div></section>'
+ return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Pricing</span><h1>Simple, predictable investment.</h1><p class="sub light">Fixed quote for the build. Optional monthly plan for ongoing care.</p></div></section>'
  +'<section><div class="wrap grid3">'
- +'<div class="card"><span class="step-num">01</span><h3>The Build</h3><p>Fixed quote after a short scope call. Covers design, AI setup, integration &amp; testing.</p></div>'
- +'<div class="card" style="border-color:rgba(37,99,255,.45)"><span class="step-num">02</span><h3>Monthly Care</h3><p>Hosting, FAQ updates, monitoring &amp; clean monthly reporting. Cancel with written notice.</p></div>'
- +'<div class="card"><span class="step-num">03</span><h3>Add-ons</h3><p>Expand anytime with AI Voice Agents, extra WhatsApp flows, or new landing pages.</p></div>'
+ +'<div class="card"><span class="eyebrow" style="justify-self:start">01</span><h3>The Build</h3><p>Fixed quote after a short scope call. Covers design, AI setup, integration &amp; testing.</p></div>'
+ +'<div class="card" style="border-color:var(--blue);box-shadow:5px 5px 0 var(--blue)"><span class="eyebrow lime" style="justify-self:start">02 · Popular</span><h3>Monthly Care</h3><p>Hosting, FAQ updates, monitoring &amp; clean monthly reporting. Cancel with notice.</p></div>'
+ +'<div class="card"><span class="eyebrow" style="justify-self:start">03</span><h3>Add-ons</h3><p>Expand anytime with AI Voice Agents, extra WhatsApp flows, or new landing pages.</p></div>'
  +'</div></section>'
- +ctaBand('Get a fixed quote.','Zero hidden fees. Full ownership & terms agreed before work begins.');
+ +ctaBand('Get a fixed quote.','Zero hidden fees. Ownership & terms agreed before work begins.');
 }
-
 function pageAbout(){
  return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">About</span><h1>Practical AI for Indian businesses.</h1><p class="sub light">Founded by Deepak Suiwal — built on speed, clarity, and honest automation.</p></div></section>'
  +'<section><div class="wrap split" style="align-items:start">'
- +'<div style="display:grid;gap:20px"><p class="sub">BizvaAI helps clinics, salons, coaches, and service brands capture every enquiry with clean websites and controllable AI agents.</p>'
- +'<div class="grid2"><div class="card"><h3>Practical First</h3><p>Tools built for daily revenue tasks.</p></div><div class="card"><h3>Zero Hype</h3><p>Clear on what AI handles well.</p></div><div class="card"><h3>Full Control</h3><p>You keep your accounts &amp; data.</p></div><div class="card"><h3>India Ready</h3><p>WhatsApp-first &amp; Hinglish-ready.</p></div></div>'
+ +'<div style="display:grid;gap:18px"><p class="sub">BizvaAI helps clinics, salons, coaches, and service brands capture every enquiry with clean websites and controllable AI agents.</p>'
+ +'<div class="grid2"><div class="card"><h3>Practical First</h3><p>Systems built for daily enquiries.</p></div><div class="card"><h3>Zero Hype</h3><p>Clear on what AI handles well.</p></div><div class="card"><h3>Full Control</h3><p>You keep your accounts &amp; data.</p></div><div class="card"><h3>India Ready</h3><p>WhatsApp-first &amp; Hinglish-ready.</p></div></div>'
  +'<a class="btn btn-ghost" style="justify-self:start" href="https://deepaksuiwal.com" target="_blank" rel="noopener">Visit Deepak’s Personal Site ↗</a></div>'
- +'<div class="portrait" style="justify-self:center"><img src="assets/founder-deepak.webp" alt="Deepak Suiwal, Founder & CEO of BizvaAI"><div style="padding:18px 20px;background:#fff"><strong style="font-family:var(--display);font-size:1.15rem">Deepak Suiwal</strong><p style="font-size:.86rem;color:var(--mute)">Founder &amp; CEO · Jaipur, India</p></div></div>'
+ +'<div class="portrait" style="justify-self:center"><img src="assets/founder-deepak.webp" alt="Deepak Suiwal, Founder & CEO of BizvaAI"><div style="padding:16px 20px;background:#fff"><strong style="font-family:var(--display);font-size:1.15rem">Deepak Suiwal</strong><p style="font-size:.86rem;color:var(--mute)">Founder &amp; CEO · Jaipur, India</p></div></div>'
  +'</div></section>'
- +ctaBand('Work directly with the founder.','Start with a short consultation on email.');
+ +ctaBand('Work directly with the founder.','Start with a quick chat on WhatsApp or email.');
 }
-
 function pageContact(){
- return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Contact</span><h1>Let’s start your project.</h1><p class="sub light">Email directly or send your requirements below.</p></div></section>'
+ return '<section class="dark-band page-hero"><div class="wrap"><span class="eyebrow dark">Contact</span><h1>Let’s start your project.</h1><p class="sub light">Reach us directly on email, phone/WhatsApp, or the form below.</p></div></section>'
  +'<section><div class="wrap split" style="align-items:start">'
- +'<div style="display:grid;gap:18px"><div class="card"><h3>Direct Email</h3><p><a href="mailto:'+EMAIL+'" style="color:var(--blue);font-weight:700">'+EMAIL+'</a></p></div><div class="media-card"><img src="assets/web-studio.webp" alt="BizvaAI studio"></div></div>'
- +'<div class="card" style="padding:30px"><h3>Project Enquiry</h3><form id="cForm"><div class="field"><label>Your Name</label><input id="fn" required></div><div class="field"><label>Business Name</label><input id="fb" required></div><div class="field"><label>What do you need?</label><select id="fs"><option>AI Support / Sales Agent</option><option>WhatsApp Automation</option><option>Premium Website</option><option>AI Voice Agent</option><option>Full Stack</option></select></div><div class="field"><label>Short Details</label><textarea id="fm" placeholder="Tell us about your business and goals..."></textarea></div><button class="btn btn-primary" type="submit">Send Email →</button><p style="font-size:.78rem;color:var(--mute)">Opens your email app addressed to '+EMAIL+'.</p></form></div>'
+ +'<div style="display:grid;gap:16px">'
+ +'<div class="card"><h3>Direct Contact</h3><p><strong>Email:</strong> <a href="mailto:'+EMAIL+'" style="color:var(--blue);font-weight:700">'+EMAIL+'</a></p><p><strong>Phone / WhatsApp:</strong> <a href="tel:'+PHONE+'" style="color:var(--blue);font-weight:700">+91 70231 57042</a></p><div style="padding-top:6px"><a class="btn btn-lime btn-sm" href="'+WA+'" target="_blank" rel="noopener">Chat on WhatsApp →</a></div></div>'
+ +'<div class="media-card"><img src="assets/web-studio.webp" alt="BizvaAI studio workspace"></div></div>'
+ +'<div class="card" style="padding:28px"><h3>Project Enquiry</h3><form id="cForm" novalidate>'
+ +'<div class="field"><label for="fn">Your Name *</label><input id="fn" autocomplete="name" required></div>'
+ +'<div class="field"><label for="fb">Business Name *</label><input id="fb" autocomplete="organization" required></div>'
+ +'<div class="field"><label for="fs">Service Needed</label><select id="fs"><option>AI Support / Sales Agent</option><option>WhatsApp Automation</option><option>Premium Website</option><option>AI Voice Agent</option><option>Full Stack</option></select></div>'
+ +'<div class="field"><label for="fm">Short Details *</label><textarea id="fm" placeholder="Tell us your main enquiry challenge..." required></textarea></div>'
+ +'<div class="form-msg" id="fMsg" role="alert"></div>'
+ +'<button class="btn btn-primary" type="submit">Send Enquiry →</button></form></div>'
  +'</div></section>';
 }
 
 function buildChrome(){
  document.getElementById('navLinks').innerHTML=NAV.map(function(n){return '<a href="#/'+n[0]+'" data-n="'+n[0]+'">'+n[1]+'</a>';}).join('');
  document.getElementById('mobileMenu').innerHTML=NAV.map(function(n){return '<a href="#/'+n[0]+'" data-n="'+n[0]+'">'+n[1]+'</a>';}).join('')+'<a class="btn btn-primary" href="#/contact">Book a Call →</a>';
- document.getElementById('siteFooter').innerHTML='<div class="wrap"><div class="foot-grid"><div><div class="brand" style="margin-bottom:12px">Bizva<span>Ai</span></div><p style="max-width:34ch;font-size:.9rem">Custom AI agents, WhatsApp automation &amp; fast websites for growing businesses.</p></div><div><h4>Services</h4><ul>'+SERVICES.slice(0,4).map(function(s){return '<li><a href="#/services/'+s.slug+'">'+s.name+'</a></li>';}).join('')+'</ul></div><div><h4>Company</h4><ul>'+NAV.map(function(n){return '<li><a href="#/'+n[0]+'">'+n[1]+'</a></li>';}).join('')+'</ul></div><div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refund</a></li></ul></div></div><div class="foot-base"><span>© BizvaAI · Jaipur, India</span><span>'+EMAIL+'</span></div></div>';
+ document.getElementById('siteFooter').innerHTML='<div class="wrap"><div class="foot-grid"><div><div class="brand" style="margin-bottom:10px">Bizva<span>Ai</span></div><p style="max-width:34ch;font-size:.9rem">Custom AI agents, WhatsApp automation &amp; fast websites for growing businesses.</p></div><div><h4>Services</h4><ul>'+SERVICES.slice(0,4).map(function(s){return '<li><a href="#/services/'+s.slug+'">'+s.name+'</a></li>';}).join('')+'</ul></div><div><h4>Company</h4><ul>'+NAV.map(function(n){return '<li><a href="#/'+n[0]+'">'+n[1]+'</a></li>';}).join('')+'</ul></div><div><h4>Contact &amp; Legal</h4><ul><li><a href="mailto:'+EMAIL+'">'+EMAIL+'</a></li><li><a href="tel:'+PHONE+'">+91 70231 57042</a></li><li><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refund</a></li></ul></div></div><div class="foot-base"><span>© 2026 BizvaAI. All rights reserved.</span><span>Jaipur, India</span></div></div>';
  var b=document.getElementById('burger'),m=document.getElementById('mobileMenu');
  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);});
  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});
 }
 
+function initQuiz(){
+ var opts=document.querySelectorAll('#qOpts .q-opt');if(!opts.length)return;
+ opts.forEach(function(btn){btn.addEventListener('click',function(){
+  var q=QUIZ[+btn.getAttribute('data-q')];
+  opts.forEach(function(b){b.setAttribute('aria-pressed',b===btn);});
+  document.getElementById('qTitle').textContent=q[3];
+  document.getElementById('qDesc').textContent=q[4];
+  document.getElementById('qLink').setAttribute('href','#/services/'+q[2]);
+ });});
+}
+function initCompare(){
+ var t=document.getElementById('cmpToggle');if(!t)return;
+ var gc=document.getElementById('gCard'),ge=document.getElementById('gEmoji'),gf=document.getElementById('gFill'),gs=document.getElementById('gStatus'),rows=document.getElementById('cmpRows');
+ function draw(m){
+  var d=CMP[m];t.classList.toggle('ai',d.on);
+  t.querySelectorAll('button').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-c')===m);});
+  gc.classList.toggle('on',d.on);ge.textContent=d.emoji;gf.style.width=d.pct+'%';gs.textContent=d.status;
+  rows.innerHTML=d.rows.map(function(r){return '<div class="cmp-row '+(d.on?'on':'')+'"><span class="cmp-dot">'+(d.on?'✓':'✕')+'</span><span>'+r+'</span></div>';}).join('');
+ }
+ t.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){draw(b.getAttribute('data-c'));});});
+ draw('ai');
+}
+var tTimer=null;
+function initTerm(){
+ var el=document.getElementById('termBody');if(!el)return;
+ var lines=[['t-lime','$ bizvaai start --channel whatsapp'],['t-mute','→ Incoming chat · 10:15 PM (after hours)'],['t-cyan','[AI] Loaded approved FAQs & timings'],['t-lime','[SENT] Menu PDF + Friday 11:00 AM / 4:30 PM'],['t-mute','→ Lead captured ✓ Ready for team confirmation']];
+ el.innerHTML=lines.map(function(l){return '<div class="'+l[0]+'">'+l[1]+'</div>';}).join('');
+}
 function initTabs(){
- var root=document.getElementById('indTabs'),panel=document.getElementById('indPanel');
- if(!root||!panel)return;
+ var root=document.getElementById('indTabs'),panel=document.getElementById('indPanel');if(!root||!panel)return;
  function show(i){
   root.querySelectorAll('.tab').forEach(function(t,j){t.setAttribute('aria-selected',i===j);});
   panel.innerHTML='<span class="eyebrow" style="justify-self:start">'+TABS[i][0]+' · Fictional Example</span><p style="color:var(--mute);font-size:.9rem">Scenario: '+TABS[i][1]+'</p><p class="quote-reply">“'+TABS[i][2]+'”</p>';
@@ -531,29 +525,27 @@ function initTabs(){
  root.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){show(+t.getAttribute('data-t'));});});
  show(0);
 }
-
 var vTimer=null;
 function initVoice(){
- var btn=document.getElementById('voiceBtn'),lines=document.querySelectorAll('#vLines .v-line');
- if(!btn||!lines.length)return;
+ var btn=document.getElementById('voiceBtn'),lines=document.querySelectorAll('#vLines .v-line');if(!btn||!lines.length)return;
  btn.addEventListener('click',function(){
-  clearInterval(vTimer);var i=0;lines.forEach(function(l){l.classList.remove('on');});
-  lines[0].classList.add('on');i=1;
-  vTimer=setInterval(function(){if(i<lines.length){lines[i].classList.add('on');i++;}else clearInterval(vTimer);},1100);
+  clearInterval(vTimer);var i=0;lines.forEach(function(l){l.classList.remove('on');});lines[0].classList.add('on');i=1;
+  vTimer=setInterval(function(){if(i<lines.length){lines[i].classList.add('on');i++;}else clearInterval(vTimer);},1050);
  });
 }
-
 function initForm(){
- var f=document.getElementById('cForm');if(!f)return;
+ var f=document.getElementById('cForm'),msg=document.getElementById('fMsg');if(!f||!msg)return;
  f.addEventListener('submit',function(e){
   e.preventDefault();
-  var body='Name: '+document.getElementById('fn').value+'\nBusiness: '+document.getElementById('fb').value+'\nService: '+document.getElementById('fs').value+'\n\n'+document.getElementById('fm').value;
-  location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('BizvaAI Enquiry — '+document.getElementById('fb').value)+'&body='+encodeURIComponent(body);
+  var n=document.getElementById('fn').value.trim(),b=document.getElementById('fb').value.trim(),d=document.getElementById('fm').value.trim(),s=document.getElementById('fs').value;
+  if(!n||!b||!d){msg.className='form-msg err';msg.textContent='Please fill in your name, business name, and short details.';return;}
+  msg.className='form-msg ok';msg.textContent='Ready! Opening your email app to send your enquiry to '+EMAIL+'.';
+  var body='Name: '+n+'\nBusiness: '+b+'\nService: '+s+'\n\n'+d;
+  setTimeout(function(){location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('BizvaAI Enquiry — '+b)+'&body='+encodeURIComponent(body);},350);
  });
 }
-
 function route(){
- clearInterval(vTimer);
+ clearInterval(vTimer);clearTimeout(tTimer);
  var h=(location.hash||'#/home').replace(/^#\//,'').split('/'),p=h[0]||'home',html='';
  if(p==='home')html=pageHome();
  else if(p==='services'&&h[1]){var s=SERVICES.filter(function(x){return x.slug===h[1];})[0];html=s?pageService(s):pageServices();}
@@ -568,7 +560,7 @@ function route(){
  app.innerHTML=html;app.classList.remove('fade');void app.offsetWidth;app.classList.add('fade');
  document.querySelectorAll('[data-n]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-n')===p);});
  window.scrollTo({top:0,left:0,behavior:'instant'});
- initTabs();initVoice();initForm();
+ initQuiz();initCompare();initTerm();initTabs();initVoice();initForm();
 }
 buildChrome();
 window.addEventListener('hashchange',route);
