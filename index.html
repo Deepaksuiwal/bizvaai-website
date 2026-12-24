@@ -932,6 +932,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 </style>
+<style>
+
+.hero-grid>*{min-width:0}
+.hero{position:relative;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(currentColor .85px,transparent 1px) 0 0/18px 18px;opacity:.15;mask-image:linear-gradient(110deg,transparent 30%,black 90%)}
+@keyframes enterPanel{from{opacity:0;translate:0 18px}}
+@keyframes scrollLine{from{scale:0 1}to{scale:1 1}}
+@media(prefers-reduced-motion:no-preference){
+.hero-visual,.hero-photo,.hero-copy>.lede,.hero-copy>.cta-row{animation:enterPanel .85s cubic-bezier(.2,.8,.2,1) backwards}
+.hero-copy>.cta-row{animation-delay:.15s}
+@supports(animation-timeline:scroll()){
+header::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:3px;background:var(--orange,var(--blue));transform-origin:left;animation:scrollLine linear both;animation-timeline:scroll(root)}
+}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.hero{background:radial-gradient(ellipse at 85% 60%,#2049bc,transparent 55%),#061535;color:white}
+.hero .hero-copy h1{color:white;letter-spacing:-.055em;font-size:clamp(48px,5.9vw,84px);text-wrap:balance}
+.hero .hero-copy .squiggle-wrap{color:#86cfff}
+.hero .lede{color:#d7e4ff;max-width:46ch}
+.hero .btn-primary{background:#96deff;color:#071938;border-color:transparent;box-shadow:0 8px 32px #239fff40}
+.hero .btn-ghost,.hero .rotator{background:#ffffff0c;border:1px solid #ffffff47;color:white}
+.hero #rotWord{color:#96deff}
+.hero .btn:hover{background:white;color:#102357}
+.hero-visual:before{background:linear-gradient(135deg,#ffffff38,#ffffff08);border:1px solid #ffffff55}
+.hero-visual{color:#071938}
+.founder-link{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700;color:white;text-decoration:none}
+.founder-link img{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #ffffff92}
+.founder-link small{display:block;color:#c3d5f7;font-weight:400}
+.founder-link:hover{color:#96deff}
+@media(max-width:700px){.hero .hero-copy h1{font-size:clamp(36px,11vw,58px)}.hero .lede{font-size:16px}.hero .hero-copy{gap:16px}.hero-visual{width:100%}}
+</style>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
@@ -977,8 +1008,8 @@ var SERVICES=[
 {slug:'monthly-ai-care',icon:'care',name:'Monthly AI Care & Reporting',short:'Monitoring and updates as agreed in the scope to ensure your systems remain relevant to your business needs.',detail:'Our monthly care involves monitoring and updates as agreed in the scope to ensure your system remains accurate and aligned with your business.',eyebrow:'Continuous Optimization',h1:'Ongoing support and optimization.',sub:'Technology and business needs change. We help ensure your AI tools stay updated and effective.',problem:'If you change your services, pricing, or location, your AI needs to be updated. Without regular maintenance, automated systems can eventually provide outdated information.',does:'This is an ongoing service where we monitor your agents, update their knowledge base with your latest information, and provide reports on system activity.',included:['Knowledge base updates (Pricing, Services, Business Info).','Performance monitoring and accuracy checks.','Periodic interaction and lead reports.','Technical support as defined in the scope.'],how:'On a regular schedule, we review how the AI is interacting with customers. We identify any gaps in its knowledge and update the logic so it remains helpful and accurate to your current business state.',who:'BizvaAI clients who prefer a managed experience where the technical updates are handled by a specialist.',faq:[['Why is ongoing care recommended?','To help ensure the AI does not provide outdated information as your business evolves.'],['What is included in the reports?','Reports typically include data on interaction volumes and common customer questions to help you understand your audience better.'],['What are the terms for cancellation?','Cancellation and ownership terms are discussed and agreed in writing before work starts as part of the project scope.']],cta:'Contact info@bizvaai.com',img:''+__A.a3+'',alt:'A calm workspace seen from behind, with no readable screen'}];
 
 var HOME_CHAT=[
- ['c','10:15 PM','Hi, I saw your ad for the skin treatment. What is the cost?'],
- ['a','10:15 PM','Hello! Thanks for reaching out to [Business Name]. Would you like to see our service menu or book a quick consultation?'],
+ ['c','10:15 PM','Hi, how much is a facial?'],
+ ['a','10:15 PM','Facials start at ₹950. Would you like the menu or an appointment?'],
  ['c','10:16 PM','I want to see the menu first.'],
  ['a','10:16 PM','Here is our service list: Services_Menu.pdf. Slots open Thursday & Friday — shall I check timings?'],
  ['c','10:17 PM','Yes, Friday please!'],
@@ -1076,19 +1107,19 @@ function pageHome(){
  return '<section class="hero"><div class="wrap hero-grid">'
  +'<div class="hero-copy">'
  +'<span class="rotator"><span class="dot"></span>Building: <span id="rotWord">AI Support Agents</span></span>'
- +'<h1>Business systems that reply <span class="squiggle-wrap">when you can’t.<svg class="squiggle" viewBox="0 0 360 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 C65 3, 125 15, 185 8 S300 4, 356 10"/></svg></span></h1>'
- +'<p class="lede">BizvaAI is an AI company building custom AI agents, WhatsApp automation, and fast mobile-first websites for Indian clinics, salons, coaching institutes, and growing businesses.</p>'
+ +'<h1>AI that replies <span class="squiggle-wrap">when you can’t.<svg class="squiggle" viewBox="0 0 360 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 C65 3, 125 15, 185 8 S300 4, 356 10"/></svg></span></h1>'
+ +'<p class="lede">Turn WhatsApp enquiries into bookings with AI agents and fast websites built for clinics, salons and coaching centres across India.</p>'
  +'<div class="cta-row"><a class="btn btn-primary" href="#/demos">Explore Live Demos <span class="arr">→</span></a><a class="btn btn-ghost" href="'+mail('Quote request — BizvaAI')+'">Email for a Quote</a></div>'
- +'<div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>C</span><span>S</span><span>R</span><span>+</span></div><span>Built for clinics, salons, coaching &amp; local businesses · India</span></div>'
+ +'<a class="founder-link" href="#/about"><img src="'+__A.a6+'" alt=""><span>Meet Deepak Suiwal<small>Founder of BizvaAI</small></span> &rarr;</a>'
  +'</div>'
  +'<div class="hero-visual">'
  +'<span class="spark-star" style="left:6px;bottom:34%;font-size:1.5rem" aria-hidden="true">✦</span>'
  +'<span class="spark-star" style="right:-4px;top:36%;color:var(--blue);animation-delay:-1s" aria-hidden="true">+</span>'
  +'<div class="postit" aria-hidden="true">P.S. Missed leads don’t wait till 10 AM.</div>'
  +'<div class="chip-float c1">⚡ Replied at 10:15 PM</div>'
- +'<div class="chip-float c2">📅 Slot noted for Fri</div>'
+ +'<div class="chip-float c2">📅 Friday slots available</div>'
  +'<div class="hero-photo-frame"><div class="hero-photo-inner"><img src="'+__A.a0+'" alt="A business owner at a bright, modern reception desk holding a phone" fetchpriority="high"></div></div>'
- +'<div class="phone-mini" aria-label="Labelled fictional example WhatsApp chat"><div class="phone-screen"><div class="phone-head"><span class="phone-avatar">B</span><span><b>[Business Name]</b><small>BizvaAI · fictional example</small></span></div><div class="phone-body" id="heroChat">'+chatBubbles(HOME_CHAT)+'<div class="typing" id="typing"><i></i><i></i><i></i></div></div></div></div>'
+ +'<div class="phone-mini" aria-label="Labelled fictional example WhatsApp chat"><div class="phone-screen"><div class="phone-head"><span class="phone-avatar">B</span><span><b>Bloom Salon</b><small>BizvaAI · fictional example</small></span></div><div class="phone-body" id="heroChat">'+chatBubbles(HOME_CHAT)+'<div class="typing" id="typing"><i></i><i></i><i></i></div></div></div></div>'
  +'</div></div></section>'
 
  +'<div class="ribbons" aria-hidden="true">'
