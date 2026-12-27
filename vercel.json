@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "for f in assets/branding/*.b64; do base64 -d \"$f\" > \"${f%.b64}\"; done",
+  "outputDirectory": "."
+}
