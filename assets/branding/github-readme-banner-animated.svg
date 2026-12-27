@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="BizvaAi — AI Company. Build. Automate. Grow. Building intelligent AI agents, no-code automations, and connected business systems.">
+  <defs>
+    <linearGradient id="br_beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#C6F432" stop-opacity="1"/>
+    </linearGradient>
+    <pattern id="br_dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#E2E8F0"/>
+    </pattern>
+    <clipPath id="br_clip"><rect x="2" y="2" width="1596" height="396" rx="22"/></clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="#FBFAF6" stroke="#E2E8F0" stroke-width="2"/>
+  <g clip-path="url(#br_clip)">
+    <rect x="940" y="0" width="660" height="400" fill="#FFFFFF"/>
+    <rect x="940" y="0" width="660" height="400" fill="url(#br_dots)" opacity="0.85"/>
+    <circle cx="1480" cy="40" r="210" fill="#EFF6FF" opacity="0.7"/>
+    <rect x="2" y="2" width="1596" height="5" fill="#2563EB" opacity="0.16"/>
+    <rect x="-260" y="3" width="280" height="3.5" fill="url(#br_beam)"><animate attributeName="x" values="-260;1600" dur="9s" repeatCount="indefinite"/></rect>
+  </g>
+  <line x1="940" y1="36" x2="940" y2="364" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Identity Block -->
+  <g transform="translate(64, 52)"><g transform="scale(1.31250)"><rect x="2" y="2" width="60" height="60" rx="16" fill="#0F172A"/><rect x="5" y="5" width="54" height="54" rx="13" fill="#2563EB"/><path d="M36 12L19 36h12l-3 16 17-24H33l3-16z" fill="#C6F432" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/></g></g>
+  <text x="168" y="106" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#0F172A" letter-spacing="-1.6">Bizva<tspan fill="#2563EB">Ai</tspan></text>
+  <rect x="406" y="72" width="154" height="32" rx="16" fill="#0F172A"/>
+  <circle cx="426" cy="88" r="5" fill="#C6F432"/>
+  <text x="440" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">AI COMPANY</text>
+
+  <text x="64" y="202" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#0F172A" letter-spacing="-1">Build. <tspan fill="#2563EB">Automate.</tspan> Grow.</text>
+  <text x="64" y="246" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="500" fill="#475569">Building intelligent AI agents, no-code automations,</text>
+  <text x="64" y="275" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="500" fill="#475569">and connected business systems.</text>
+
+  <!-- Official link & highlight pills -->
+  <rect x="64" y="312" width="224" height="44" rx="12" fill="#2563EB"/>
+  <text x="176" y="340" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#FFFFFF">bizvaai.com ↗</text>
+
+  <rect x="304" y="312" width="256" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="432" y="340" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#0F172A">AI AGENTS · N8N · WEB</text>
+
+  <rect x="576" y="312" width="256" height="44" rx="12" fill="#C6F432" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="704" y="340" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">FOUNDER: DEEPAK SUIWAL</text>
+
+  <!-- Right Connected AI Workflow Graphic -->
+  <path d="M1030 198 L1170 120 L1310 198 L1450 120 M1030 198 L1170 278 L1310 198 L1450 278 M1170 120 L1170 278" fill="none" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="6" fill="#2563EB"><animateMotion dur="6s" repeatCount="indefinite" path="M 1030 198 L 1170 120 L 1310 198 L 1450 120"/></circle><circle r="6" fill="#C6F432" stroke="#0F172A" stroke-width="1.5"><animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M 1030 198 L 1170 278 L 1310 198 L 1450 278"/></circle>
+
+  <!-- Workflow Nodes -->
+  <rect x="976" y="168" width="108" height="60" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="1030" y="194" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">INPUT</text>
+  <text x="1030" y="214" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Trigger</text>
+
+  <rect x="1116" y="90" width="108" height="60" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="1170" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">AGENT</text>
+  <text x="1170" y="136" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Support</text>
+
+  <rect x="1116" y="248" width="108" height="60" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="1170" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563EB">AGENT</text>
+  <text x="1170" y="294" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Sales</text>
+
+  <rect x="1250" y="164" width="120" height="68" rx="16" fill="#0F172A"/>
+  <g transform="translate(1264, 180)"><g transform="scale(0.56250)"><rect x="2" y="2" width="60" height="60" rx="16" fill="#0F172A"/><rect x="5" y="5" width="54" height="54" rx="13" fill="#2563EB"/><path d="M36 12L19 36h12l-3 16 17-24H33l3-16z" fill="#C6F432" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/></g></g>
+  <text x="1310" y="196" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Bizva<tspan fill="#C6F432">Ai</tspan></text>
+  <text x="1310" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#93C5FD">ENGINE</text>
+
+  <rect x="1396" y="90" width="128" height="60" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="1460" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">CHANNEL</text>
+  <text x="1460" y="136" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">WhatsApp</text>
+
+  <rect x="1396" y="248" width="128" height="60" rx="14" fill="#ECFDF3" stroke="#BBF7D0" stroke-width="2"/>
+  <text x="1460" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#16A34A">OUTPUT</text>
+  <text x="1460" y="294" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Growth</text>
+</svg>
