@@ -860,6 +860,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
 footer ul a{text-decoration:none;color:#CBD5E1;font-size:.92rem;font-weight:500;padding:4px 0;display:inline-flex;transition:color .2s,transform .2s}
 footer ul a:hover{color:var(--lime);transform:translateX(4px)}
 .foot-base{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid #1E293B;padding-top:20px;font-size:.84rem;color:#94A3B8}
+.foot-base+p{font-size:.8rem;color:#94A3B8;margin:14px 0 0}.foot-base+p a{color:#CBD5E1}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -1271,7 +1272,7 @@ function buildChrome(){
  +'<div><h4>Services</h4><ul>'+SERVICES.map(function(s){return '<li><a href="#/services/'+s.slug+'">'+s.name+'</a></li>';}).join('')+'</ul></div>'
  +'<div><h4>Company</h4><ul>'+NAV.map(function(n){return '<li><a href="#/'+n[0]+'">'+n[1]+'</a></li>';}).join('')+'</ul></div>'
  +'<div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refund</a></li></ul></div></div>'
- +'<div class="foot-base"><span>© BizvaAI. All rights reserved.</span><span>info@bizvaai.com</span><span>Built in India 🇮🇳</span></div></div>';
+ +'<div class="foot-base"><span>© BizvaAI. All rights reserved.</span><span>info@bizvaai.com</span><span>Built in India 🇮🇳</span></div><p>AI tools provided by <a href="https://free.ai/" rel="sponsored">Free.ai</a></p></div>';
  var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
  burger.addEventListener('click',function(){var open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close menu':'Open menu');});
  menu.addEventListener('click',function(e){if(e.target.closest('a')){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Open menu');}});
