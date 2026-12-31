@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="BizvaAi GitHub Repository Social Preview">
+  <defs>
+    <pattern id="sp_dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#E2E8F0"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="#FBFAF6"/>
+  <rect width="1280" height="640" fill="url(#sp_dots)" opacity="0.75"/>
+  <circle cx="1140" cy="110" r="240" fill="#EFF6FF" opacity="0.8"/>
+  <circle cx="140" cy="560" r="200" fill="#ECFCCB" opacity="0.55"/>
+
+  <!-- Safe centered enterprise card -->
+  <rect x="72" y="64" width="1136" height="512" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2.5"/>
+  <rect x="72" y="64" width="1136" height="10" rx="5" fill="#2563EB"/>
+
+  <g transform="translate(128, 128)"><g transform="scale(1.50000)"><rect x="2" y="2" width="60" height="60" rx="16" fill="#0F172A"/><rect x="5" y="5" width="54" height="54" rx="13" fill="#2563EB"/><path d="M36 12L19 36h12l-3 16 17-24H33l3-16z" fill="#C6F432" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/></g></g>
+  <text x="248" y="192" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#0F172A" letter-spacing="-2">Bizva<tspan fill="#2563EB">Ai</tspan></text>
+
+  <rect x="528" y="148" width="174" height="38" rx="19" fill="#0F172A"/>
+  <circle cx="552" cy="167" r="6" fill="#C6F432"/>
+  <text x="570" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#FFFFFF">AI COMPANY</text>
+
+  <text x="128" y="304" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#0F172A" letter-spacing="-1.5">Build. <tspan fill="#2563EB">Automate.</tspan> Grow.</text>
+  <text x="128" y="366" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#475569">Building intelligent AI agents, no-code automations,</text>
+  <text x="128" y="404" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#475569">and connected business systems.</text>
+
+  <!-- Bottom tags inside card -->
+  <rect x="128" y="458" width="234" height="52" rx="14" fill="#2563EB"/>
+  <text x="245" y="491" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#FFFFFF">bizvaai.com</text>
+
+  <rect x="382" y="458" width="330" height="52" rx="14" fill="#FBFAF6" stroke="#E2E8F0" stroke-width="1.8"/>
+  <text x="547" y="491" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A">github.com/Deepaksuiwal</text>
+
+  <rect x="732" y="458" width="246" height="52" rx="14" fill="#C6F432" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="855" y="491" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="800" fill="#0F172A">JAIPUR · INDIA</text>
+</svg>
